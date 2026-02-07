@@ -69,7 +69,7 @@ Loops are used to repeat a block of code multiple times.
 
 ### Sample Code
 
-```dart
+````dart
 void main() {
   // For Loop
   for (int i = 0; i < 5; i++) {
@@ -89,7 +89,6 @@ void main() {
     print(fruit);
   }
 }
-```
 
 ## 4. Functions
 
@@ -119,7 +118,7 @@ void main() {
 
   print("Product: ${multiply(4.0, 2.5)}");
 }
-```
+````
 
 # DART BASICS
 
