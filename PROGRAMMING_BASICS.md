@@ -69,7 +69,7 @@ Loops are used to repeat a block of code multiple times.
 
 ### Sample Code
 
-````dart
+```dart
 void main() {
   // For Loop
   for (int i = 0; i < 5; i++) {
@@ -89,6 +89,7 @@ void main() {
     print(fruit);
   }
 }
+```
 
 ## 4. Functions
 
@@ -118,7 +119,7 @@ void main() {
 
   print("Product: ${multiply(4.0, 2.5)}");
 }
-````
+```
 
 # DART BASICS
 
@@ -526,9 +527,9 @@ setState(() {
 
 # BONUS TIPS FOR THOSE WHO PURSUE FLUTTER DEVELOPMENT
 
-# API & BACKEND
+## API & BACKEND
 
-## 1. REST APIs & HTTP Requests
+### 1. REST APIs & HTTP Requests
 
 Mobile apps often communicate with servers to fetch and save data. REST (Representational State Transfer) is a common architectural style for these APIs.
 
@@ -550,7 +551,7 @@ Future<void> fetchData() async {
 }
 ```
 
-## 2. JSON Parsing
+### 2. JSON Parsing
 
 Data from APIs usually comes in JSON format. You need to convert (serialize) JSON into Dart objects and vice-versa.
 
@@ -571,14 +572,14 @@ Map<String, dynamic> userMap = jsonDecode(jsonString);
 print(userMap['name']); // Kevin
 ```
 
-## 3. Firebase / Supabase
+### 3. Firebase / Supabase
 
 These are Backend-as-a-Service (BaaS) platforms that provide ready-to-use backend features.
 
 - **Firebase**: Google's platform offering Realtime Database, Firestore, Auth, Analytics, etc.
 - **Supabase**: An open-source Firebase alternative offering a PostgreSQL database, Auth, Storage, etc.
 
-## 4. Authentication
+### 4. Authentication
 
 Managing user identity and access.
 
@@ -586,9 +587,9 @@ Managing user identity and access.
 - **Methods**: Email/Password, Social Auth (Google, Apple), Phone Auth.
 - **BaaS**: Both Firebase and Supabase provide easy-to-implement authentication SDKs.
 
-# GIT & GITHUB
+## GIT & GITHUB
 
-## 1. Version Control System
+### 1. Version Control System
 
 Git is a distributed version control system that tracks changes in any set of files, usually used for coordinating work among programmers collaboratively developing source code during software development.
 
