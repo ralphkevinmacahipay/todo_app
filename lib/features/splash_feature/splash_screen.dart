@@ -37,7 +37,7 @@ class SplashScreen extends StatelessWidget {
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
               ),
               onPressed: () {
-                context.router.replace(RegistrationRoute());
+                Navigator.pushNamed(context, "/login");
               },
               child: Text("Get Started", style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w600, color: Colors.white)),
             ),
