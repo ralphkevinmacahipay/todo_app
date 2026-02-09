@@ -1,11 +1,7 @@
-import 'package:auto_route/annotations.dart';
-import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:todo_app/app/app_router/app_router.dart';
 
-@RoutePage()
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
 
@@ -42,6 +38,7 @@ class SplashScreen extends StatelessWidget {
               child: Text("Get Started", style: GoogleFonts.poppins(fontSize: 18, fontWeight: FontWeight.w600, color: Colors.white)),
             ),
           ),
+
           Gap(24),
         ],
       ),

@@ -1,7 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:todo_app/features/login_feature/presentation/login_screen.dart';
-import 'package:todo_app/features/registration_feature/presentation/registration_screen.dart';
-import 'package:todo_app/features/splash_feature/presentation/splash_screen.dart';
+import 'package:todo_app/features/registration_feature/registration_screen.dart';
+import 'package:todo_app/features/splash_feature/splash_screen.dart';
 
 part 'app_router.gr.dart';
 
